@@ -76,6 +76,10 @@ JP Pokecenter shiny Diancie: dianpls
 JP Movie shiny Genesect: genepls
 Mt Tensei Marshadow: marpls
 Helen's Volcanion: volcpls
+PGL shiny Tapu Koko: kokopls
+PGL shiny Tapu Lele: lelepls
+PGL shiny Tapu Bulu: bulupls
+PGL shiny Tapu Fini: finipls
 ```
 
 ### SysBot.NET functionality ###
