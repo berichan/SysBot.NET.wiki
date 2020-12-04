@@ -103,6 +103,12 @@ Jolly Nature
 - High Jump Kick
 ```
 
+Very simple:
+
+```
+.trade Scorbunny @ Life Orb
+```
+
 Advanced:
 
 ```
