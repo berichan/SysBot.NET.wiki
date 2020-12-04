@@ -7,13 +7,13 @@ These are requests where you show beri a mon holding a certain item for 3-5 seco
 
 Note that the discard mon has to be completely different to the original mon in both species and raid type (I recommend catching a rookidee or wooloo near Postwick for the discard mon) and that you should check if your request and original mon are legal beforehand (for example, don't try to shinify a shiny locked pokemon or name clear a mon's OT that is from an event)
 
-All special requests will automatically add TR relearns to the mon, so there's no need to teach TRs to any of these mons.
+All special requests will automatically add TR relearns your request mon, so there's no need to teach TRs to any of these, just relearn moves at the Pokecenter.
 
 **Name clears**
 ```
 Poké Ball: clear nickname
 Great Ball: clear OT (with your own trainer name)
-Ultra Ball: clear OT / Nickname
+Ultra Ball: clear OT & Nickname
 ```
 
 Note that these will clear nicknames to the original language's name for your species of mon. If you need a language change, see below.
@@ -52,12 +52,14 @@ Paralyze heal: turns a shiny into a non-shiny
 
 **Item request**
 
-Simply nickname any pokemon in this format: `!{item_name}` for example, `!rarecandy` or `!rareca` if it doesn't all fit. Show it to beri and switch to a discard mon. A full guide is available at [https://youtu.be/viIO8jkl4L0](https://youtu.be/viIO8jkl4L0). 
-Please make sure your item is legally obtainable! For example, don't ask for things like mega stones in sword/shield
+Simply nickname any pokemon in this format: `!{item_name}` for example, `!rarecandy` or `!rareca` if it doesn't all fit. Show it to beri and switch to a discard mon, beri will trade back your original mon holding the item you requested. A full guide is available at [https://youtu.be/viIO8jkl4L0](https://youtu.be/viIO8jkl4L0). 
+
+Please make sure your item is legally obtainable! For example, don't ask for things like mega stones in sword/shield.
 
 **Ball change**
 
 Simply nickname any pokemon in this format: `?{ball_name}` for example, `?beastball` or `?beastba` if it doesn't all fit. Show it to beri and switch to a discard mon. A full guide is available at [https://youtu.be/Lr1NZKC5Z6Q](https://youtu.be/Lr1NZKC5Z6Q). 
+
 Don't ask for illegal ball changes. For example, don't ask to switch Pokemon Go mons to a friend ball as friend balls can't be obtained in Pokemon Go!
 
 ### Distributions ###
