@@ -123,7 +123,7 @@ Advanced:
 .trade Scorbunny @ Life Orb
 Ability: Libero
 Level: 5
-Shiny: Star
+Shiny: Square
 Ball: Poke Ball
 Language: Japanese
 OT: Jotaro
