@@ -132,6 +132,7 @@ TID: 444444
 SID: 1111
 EVs: 116 HP / 188 Atk / 204 Spe  
 Jolly Nature  
+IVs: 30 SpD / 0 Atk
 - Blaze Kick  
 - Sucker Punch  
 - Gunk Shot  
