@@ -50,10 +50,12 @@ Paralyze heal: turns a shiny into a non-shiny
 ```
 
 **Item request**
+
 Simply nickname any pokemon in this format: `!{item_name}` for example, `!rarecandy` or `!rareca` if it doesn't all fit. Show it to beri and switch to a discard mon. A full guide is available at [https://youtu.be/viIO8jkl4L0](https://youtu.be/viIO8jkl4L0). 
 Please make sure your item is legally obtainable! For example, don't ask for things like mega stones in sword/shield
 
 **Ball change**
+
 Simply nickname any pokemon in this format: `?{ball_name}` for example, `?beastball` or `?beastba` if it doesn't all fit. Show it to beri and switch to a discard mon. A full guide is available at [https://youtu.be/Lr1NZKC5Z6Q](https://youtu.be/Lr1NZKC5Z6Q). 
 Don't ask for illegal ball changes. For example, don't ask to switch Pokemon Go mons to a friend ball as friend balls can't be obtained in Pokemon Go!
 
