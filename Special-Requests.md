@@ -10,91 +10,70 @@ Note that the discard mon has to be completely different to the original mon in 
 All special requests will automatically add TR relearns to the mon, so there's no need to teach TRs to any of these mons.
 
 **Name clears**
-
+```
 Poké Ball: clear nickname
-
 Great Ball: clear OT (with your own trainer name)
-
 Ultra Ball: clear OT / Nickname
-
+```
 
 Note that these will clear nicknames to the original language's name for your species of mon.
 
 **Locale changes**
-
+```
 Guard spec: Japanese 🇯🇵
-
 Dire hit: English 🇬🇧 🇺🇸
-
 X attack: German 🇩🇪
-
 X defense: French 🇫🇷
-
 X speed: Spanish 🇪🇸 🇲🇽 (names are same as eng)
-
 X accuracy: Korean 🇰🇷
-
 X sp. attack: Chinese T 🇹🇼 🇭🇰
-
 X sp. defense: Chinese S 🇨🇳
-
+```
 
 **Stat changes**
-
+```
 Full heal: 6IV only
-
 Poke doll: 5IV 0 Speed
-
 Revive: 4IV 0 Speed 0 Attack
-
-Fresh water: 5IV 0 Attack
-
+Fresh Water: 5IV 0 Attack
 Soda pop: Level 100 only
-
 Lemonade: 6IV + level 100
-
+```
 
 **Shinify**
-
+```
 Antidote: star shiny
-
 Burn heal: square shiny
-
 Ice heal: star shiny + 6IV
-
 Awakening: square shiny + 6IV
-
 Paralyze heal: turns a shiny into a non-shiny
+```
 
+**Item request**
+Simply nickname any pokemon in this format: `!{item_name}` for example, `!rarecandy` or `!rareca` if it doesn't all fit. Show it to beri and switch to a discard mon. A full guide is available at [https://youtu.be/viIO8jkl4L0](https://youtu.be/viIO8jkl4L0). 
+Please make sure your item is legally obtainable! For example, don't ask for things like mega stones in sword/shield
+
+**Ball change**
+Simply nickname any pokemon in this format: `?{ball_name}` for example, `?beastball` or `?beastba` if it doesn't all fit. Show it to beri and switch to a discard mon. A full guide is available at [https://youtu.be/Lr1NZKC5Z6Q](https://youtu.be/Lr1NZKC5Z6Q). 
+Don't ask for illegal ball changes. For example, don't ask to switch Pokemon Go mons to a friend ball as friend balls can't be obtained in Pokemon Go!
 
 ### Distributions ###
 
 Beri will emulate distributions of certain event mons. You **DON'T** need to switch to a discard mon for these, simply trade anything you're willing to lose to beri with the nickname:
-
+```
 Movie Zarude: zarudepls
-
 Movie shiny Celebi: celebipls
-
 JP Birthday Pikachu with Celebrate: pbdaypls
-
 JP Birthday Eevee with Celebrate: ebdaypls
-
 Home shiny Zeraora: zeraorapls
-
 Pokeball Plus Mew (OT: beri): mewpls
-
 Home G-Max Melmetal: melpls
-
 Original color Magearna: magpls
-
 JP Pokecenter shiny Diancie: dianpls
-
 JP Movie shiny Genesect: genepls
-
 Mt Tensei Marshadow: marpls
-
 Helen's Volcanion: volcpls
-
+```
 
 ### SysBot.NET functionality ###
 
