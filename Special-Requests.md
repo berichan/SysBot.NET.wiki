@@ -16,7 +16,7 @@ Great Ball: clear OT (with your own trainer name)
 Ultra Ball: clear OT / Nickname
 ```
 
-Note that these will clear nicknames to the original language's name for your species of mon.
+Note that these will clear nicknames to the original language's name for your species of mon. If you need a language change, see below.
 
 **Locale changes**
 ```
@@ -29,6 +29,7 @@ X accuracy: Korean 🇰🇷
 X sp. attack: Chinese T 🇹🇼 🇭🇰
 X sp. defense: Chinese S 🇨🇳
 ```
+This will also clear nicknames, if any.
 
 **Stat changes**
 ```
