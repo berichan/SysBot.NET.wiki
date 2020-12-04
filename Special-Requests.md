@@ -1,0 +1,139 @@
+This is a list of special requests beri can do.
+
+beri can be found at [https://cute.berichan.net](https://cute.berichan.net) or at my [discord](https://discord.gg/5bT8XK8dYe).
+
+## Standard special requests ##
+These are requests where you show beri a mon holding a certain item for 3-5 seconds, press B, then switch to a different mon that you don't want to get your original back with certain changes.
+
+Note that the discard mon has to be completely different to the original mon in both species and raid type (I recommend catching a rookidee or wooloo near Postwick for the discard mon) and that you should check if your request and original mon are legal beforehand (for example, don't try to shinify a shiny locked pokemon or name clear a mon's OT that is from an event)
+
+All special requests will automatically add TR relearns to the mon, so there's no need to teach TRs to any of these mons.
+
+**Name clears**
+
+Poké Ball: clear nickname
+
+Great Ball: clear OT (with your own trainer name)
+
+Ultra Ball: clear OT / Nickname
+
+
+Note that these will clear nicknames to the original language's name for your species of mon.
+
+**Locale changes**
+
+Guard spec: Japanese 🇯🇵
+
+Dire hit: English 🇬🇧 🇺🇸
+
+X attack: German 🇩🇪
+
+X defense: French 🇫🇷
+
+X speed: Spanish 🇪🇸 🇲🇽 (names are same as eng)
+
+X accuracy: Korean 🇰🇷
+
+X sp. attack: Chinese T 🇹🇼 🇭🇰
+
+X sp. defense: Chinese S 🇨🇳
+
+
+**Stat changes**
+
+Full heal: 6IV only
+
+Poke doll: 5IV 0 Speed
+
+Revive: 4IV 0 Speed 0 Attack
+
+Fresh water: 5IV 0 Attack
+
+Soda pop: Level 100 only
+
+Lemonade: 6IV + level 100
+
+
+**Shinify**
+
+Antidote: star shiny
+
+Burn heal: square shiny
+
+Ice heal: star shiny + 6IV
+
+Awakening: square shiny + 6IV
+
+Paralyze heal: turns a shiny into a non-shiny
+
+
+### Distributions ###
+
+Beri will emulate distributions of certain event mons. You **DON'T** need to switch to a discard mon for these, simply trade anything you're willing to lose to beri with the nickname:
+
+Movie Zarude: zarudepls
+
+Movie shiny Celebi: celebipls
+
+JP Birthday Pikachu with Celebrate: pbdaypls
+
+JP Birthday Eevee with Celebrate: ebdaypls
+
+Home shiny Zeraora: zeraorapls
+
+Pokeball Plus Mew (OT: beri): mewpls
+
+Home G-Max Melmetal: melpls
+
+Original color Magearna: magpls
+
+JP Pokecenter shiny Diancie: dianpls
+
+JP Movie shiny Genesect: genepls
+
+Mt Tensei Marshadow: marpls
+
+Helen's Volcanion: volcpls
+
+
+### SysBot.NET functionality ###
+
+The beri in the discord can do all of the above via a seedcheck or specialrequest (sr) but in addition to that, it can do everything SysBot.NET do such as create mons from showdown sets via `.trade` or create clean clones via `.clone` [click here to see a full list](https://github.com/kwsch/SysBot.NET/wiki/Discord-Commands) of this functionality. Please note that beri uses a `.` instead of `$`
+
+An example showdown trade command is below ([via PkHex-Plugins wiki](https://github.com/architdate/PKHeX-Plugins/wiki/ALM-Showdown-Sets#example-usage))
+
+Simple:
+
+```
+.trade Scorbunny @ Life Orb
+Ability: Libero
+Level: 5
+Shiny: Yes
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Blaze Kick  
+- Sucker Punch  
+- Gunk Shot  
+- High Jump Kick
+```
+
+Advanced:
+
+```
+.trade Scorbunny @ Life Orb
+Ability: Libero
+Level: 5
+Shiny: Star
+Ball: Poke Ball
+Language: Japanese
+OT: Jotaro
+OTGender: Male
+TID: 444444
+SID: 1111
+EVs: 116 HP / 188 Atk / 204 Spe  
+Jolly Nature  
+- Blaze Kick  
+- Sucker Punch  
+- Gunk Shot  
+- High Jump Kick
+```
