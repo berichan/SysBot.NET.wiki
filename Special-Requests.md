@@ -51,7 +51,7 @@ Ice heal: star shiny + 6IV
 Awakening: square shiny + 6IV
 Paralyze heal: turns a shiny into a non-shiny
 ```
-You can shinify an egg by showing it to beri for 3 - 5 seconds and switching to a discard mon.
+*You can shinify an **egg** by showing it to beri for 3 - 5 seconds and switching to a discard mon.
 
 **Item request**
 
