@@ -85,6 +85,9 @@ PGL shiny Tapu Koko: kokopls
 PGL shiny Tapu Lele: lelepls
 PGL shiny Tapu Bulu: bulupls
 PGL shiny Tapu Fini: finipls
+Eclipse shiny Solgaleo: solpls
+Eclipse shiny Lunala: lunapls
+ひみつ shiny Necrozma: necropls
 ```
 
 ### SysBot.NET functionality ###
