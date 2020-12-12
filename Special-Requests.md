@@ -43,6 +43,8 @@ Soda pop: Level 100 only
 Lemonade: 6IV + level 100
 ```
 
+*You can change a mon's actual nature by making it hold the respective mint and showing it to beri.
+
 **Shinify**
 ```
 Antidote: star shiny
