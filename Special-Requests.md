@@ -98,6 +98,8 @@ The beri in the discord can do all of the above via a seedcheck or specialreques
 
 An example showdown trade command is below ([via PKHex-Plugins wiki](https://github.com/architdate/PKHeX-Plugins/wiki/ALM-Showdown-Sets#example-usage))
 
+Ensure you are using the correct command. Do not add spaces where they are not required, especially between `.` and the command name.
+
 Very simple:
 
 ```
