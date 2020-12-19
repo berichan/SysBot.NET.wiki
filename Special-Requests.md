@@ -2,8 +2,6 @@ This is a list of special requests beri can do.
 
 beri can be found at [https://cute.berichan.net](https://cute.berichan.net) or on my [discord server](https://discord.gg/5bT8XK8dYe).
 
-Please note that the bot in the server is being migrated to the website and is not in use for now.
-
 ## Standard special requests ##
 These are requests where you show beri a mon holding a certain item for 3-5 seconds, press B, then switch to a different mon that you don't want to get your original back with certain changes.
 
