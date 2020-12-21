@@ -88,6 +88,8 @@ PGL shiny Tapu Fini: finipls
 Eclipse shiny Solgaleo: solpls
 Eclipse shiny Lunala: lunapls
 ひみつ shiny Necrozma: necropls
+ウルトラ shiny Kyogre: kyopls
+ウルトラ shiny Groudon: gropls
 ```
 
 ### SysBot.NET functionality ###
