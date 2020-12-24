@@ -70,6 +70,7 @@ Don't ask for illegal ball changes. For example, don't ask to switch Pokemon Go 
 Beri will emulate distributions of certain event mons. You **DON'T** need to switch to a discard mon for these, simply trade anything you're willing to lose to beri with the nickname:
 ```
 Movie Zarude: zarudepls
+Movie Zarude (Dada form): xmaspls
 Movie shiny Celebi: celebipls
 JP Birthday Pikachu with Celebrate: pbdaypls
 JP Birthday Eevee with Celebrate: ebdaypls
