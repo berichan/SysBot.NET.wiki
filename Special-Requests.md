@@ -2,6 +2,8 @@ This is a list of special requests beri can do.
 
 beri can be found at [https://cute.berichan.net](https://cute.berichan.net) or on my [discord server](https://discord.gg/5bT8XK8dYe).
 
+If you are looking for help for how to use the bot in #bot-queue in the discord server, go down to [SysBot.NET functionality](https://github.com/berichan/SysBot.NET/wiki/Special-Requests#sysbotnet-functionality)
+
 ## Standard special requests ##
 These are requests where you show beri a mon holding a certain item for 3-5 seconds, press B, then switch to a different mon that you don't want to get your original back with certain changes.
 
@@ -144,4 +146,36 @@ IVs: 30 SpD / 0 SpA
 - Sucker Punch  
 - Gunk Shot  
 - High Jump Kick
+```
+
+**Regional forms and Gigantamax:**
+
+Below are three examples
+
+```
+.trade Zapdos-Galar
+```
+
+```
+Urshifu-Rapid-Strike @ Choice Band  
+Ability: Unseen Fist  
+Gigantamax: Yes  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Surging Strikes  
+- Close Combat  
+- Aqua Jet  
+- U-turn
+```
+
+```
+.trade Raichu-Alola @ Life Orb
+Shiny: Star
+Ability: Surge Surfer
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+- Rising Voltage
+- Focus Blast
+- Volt Switch
+- Grass Knot
 ```
