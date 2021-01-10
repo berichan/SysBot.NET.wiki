@@ -150,14 +150,14 @@ IVs: 30 SpD / 0 SpA
 
 **Regional forms and Gigantamax:**
 
-Below are three examples
+Below are three examples bot commands
 
 ```
 .trade Zapdos-Galar
 ```
 
 ```
-Urshifu-Rapid-Strike @ Choice Band  
+.trade Urshifu-Rapid-Strike @ Choice Band  
 Ability: Unseen Fist  
 Gigantamax: Yes  
 EVs: 252 Atk / 4 Def / 252 Spe  
