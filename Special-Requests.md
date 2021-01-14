@@ -99,7 +99,7 @@ Eclipse shiny Lunala: lunapls
 
 The beri in the discord can do all of the above via a seedcheck or specialrequest (sr) but in addition to that, it can do everything SysBot.NET does such as create mons from showdown sets via `.trade` or create clean clones via `.clone` [click here to see a full list](https://github.com/kwsch/SysBot.NET/wiki/Discord-Commands) of this functionality. Please note that beri uses a `.` instead of `$`
 
-All discord bot functionality will happen in your DMs, a personalized tradecode will be sent to you and the bot will again DM you once your trade is starting, at which point the bot will start searching on the aforementioned trade code.
+All discord bot functionality will happen in your DMs, a personalized tradecode will be sent to you and the bot will again DM you once your trade is starting, at which point the bot will start searching on the aforementioned trade code. The original request **must be sent in the #bot-queue channel**, commands will not work in other channels.
 
 An example showdown trade command is below ([via PKHex-Plugins wiki](https://github.com/architdate/PKHeX-Plugins/wiki/ALM-Showdown-Sets#example-usage))
 
