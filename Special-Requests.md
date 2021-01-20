@@ -2,7 +2,7 @@ This is a list of special requests beri can do.
 
 beri can be found at [https://cute.berichan.net](https://cute.berichan.net) or on my [discord server](https://discord.gg/5bT8XK8dYe).
 
-If you are looking for help for how to use the bot in #bot-queue in the discord server, go down to [SysBot.NET functionality](https://github.com/berichan/SysBot.NET/wiki/Special-Requests#sysbotnet-functionality)
+If you are looking for help for how to use the bot in #bot-queue-pokemon in the discord server, go down to [SysBot.NET functionality](https://github.com/berichan/SysBot.NET/wiki/Special-Requests#sysbotnet-functionality)
 
 ## Standard special requests ##
 These are requests where you show beri a mon holding a certain item for 3-5 seconds, press B, then switch to a different mon that you don't want to get your original back with certain changes.
