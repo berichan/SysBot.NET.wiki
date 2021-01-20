@@ -95,7 +95,7 @@ Eclipse shiny Lunala: lunapls
 ウルトラ shiny Groudon: gropls
 ```
 
-These are also done via a special request `.sr` in the server.
+These are also done via a special request `.sr` in the server, ensure you've nicknamed your pokemon correctly.
 
 ### SysBot.NET functionality ###
 
