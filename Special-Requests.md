@@ -95,6 +95,8 @@ Eclipse shiny Lunala: lunapls
 ウルトラ shiny Groudon: gropls
 ```
 
+These are also done via a special request `.sr` in the server.
+
 ### SysBot.NET functionality ###
 
 The beri in the discord can do all of the above via a seedcheck or specialrequest (sr) but in addition to that, it can do everything SysBot.NET does such as create mons from showdown sets via `.trade` or create clean clones via `.clone` [click here to see a full list](https://github.com/kwsch/SysBot.NET/wiki/Discord-Commands) of this functionality. Please note that beri uses a `.` instead of `$`
