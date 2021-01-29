@@ -93,6 +93,7 @@ Eclipse shiny Lunala: lunapls
 ひみつ shiny Necrozma: necropls
 ウルトラ shiny Kyogre: kyopls
 ウルトラ shiny Groudon: gropls
+V-create non-shiny Rayquaza: rayqvpls
 ```
 
 These are also done via a special request `.sr` in the server, ensure you've nicknamed your pokemon correctly.
