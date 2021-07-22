@@ -4,6 +4,8 @@ beri can be found at [https://cute.berichan.net](https://cute.berichan.net) or o
 
 If you are looking for help for how to use the bot in #bot-queue-pokemon in the discord server, go down to [SysBot.NET functionality](https://github.com/berichan/SysBot.NET/wiki/Special-Requests#sysbotnet-functionality)
 
+If you wish to run your own bot, you will need to compile the program yourself. As this is a SysBot.NET fork, [the bot startup details are the same, read over them.](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details)
+
 ## Standard special requests ##
 These are requests where you show beri a mon holding a certain item for 3-5 seconds, press B, then switch to a different mon that you don't want to get your original back with certain changes.
 
