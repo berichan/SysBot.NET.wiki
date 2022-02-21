@@ -97,6 +97,7 @@ Eclipse shiny Lunala: lunapls
 ウルトラ shiny Groudon: gropls
 Lancer shiny Zacian: zacpls
 Arthur shiny Zamazenta: zampls
+Crown shiny Articuno-Galar: unopls
 ```
 
 These are also done via a special request `.sr` in the server, ensure you've nicknamed your pokemon correctly.
