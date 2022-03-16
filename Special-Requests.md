@@ -137,7 +137,7 @@ Jolly Nature
 Advanced:
 
 ```
-.trade Scorbunny @ Life Orb
+.trade Scorbunny (F) @ Life Orb
 Ability: Libero
 Level: 5
 Shiny: Square
