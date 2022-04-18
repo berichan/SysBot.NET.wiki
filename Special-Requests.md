@@ -99,6 +99,7 @@ Lancer shiny Zacian: zacpls
 Arthur shiny Zamazenta: zampls
 Crown shiny Articuno-Galar: unopls
 Wild shiny Zapdos-Galar: dospls
+Armor shiny Moltres-Galar: trespls
 ```
 
 These are also done via a special request `.sr` in the server, ensure you've nicknamed your pokemon correctly.
