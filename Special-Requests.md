@@ -7,7 +7,7 @@ If you are looking for help for how to use the bot in #bot-queue-pokemon in the 
 If you wish to run your own bot, you will need to compile the program yourself. As this is a SysBot.NET fork, [the bot startup details are the same, read over them.](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details)
 
 ## Standard special requests ##
-These are requests where you show beri a mon holding a certain item for 3-5 seconds, press B, then switch to a completely different mon (both in species and catch area) that you don't want to get your original back with certain changes.
+These are requests where you show beri a mon holding a certain item for 3-5 seconds, press B, then switch to a completely different mon (both in species and catch area) that you don't want to get your original back with certain changes. In the discord, you may join the special request queue for compatible pokemon games by entering `.sr` as a command in the respective channel.
 
 Note that the discard mon has to be completely different to the original mon in both species and raid type (I recommend catching a rookidee or wooloo near Postwick for the discard mon) and that you should check if your request and original mon are legal beforehand (for example, don't try to shinify a shiny locked pokemon or name clear a mon's OT that is from an event)
 
