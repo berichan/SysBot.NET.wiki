@@ -189,3 +189,10 @@ Modest Nature
 - Volt Switch
 - Grass Knot
 ```
+
+### Files ###
+
+You may also ask the bot to trade you a file, simply enter `.trade` with the pokemon file attached to be placed in the trade queue with that pokemon.
+
+![files2](https://user-images.githubusercontent.com/66521620/190495088-aac50a29-f97f-4a5a-8ee4-f72ece1197ef.gif)
+
